@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milica Vranić | Economics PhD</title>
+<meta name="description" content="PhD candidate in Economics at Universidad Carlos III de Madrid. Labor, education, and development economics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6c89f'/%3E%3Cstop offset='1' stop-color='%23c8683f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a PhD student's personal page — warm, friendly, quietly charming
+   IDEA: design 1, simplified: name once, CV once, email once
+   PICTURE: large square portrait with a thin offset terracotta outline
+   COLOUR/TYPE: cream, warm ink, terracotta; small sunset gradient accents; Lora + Inter
+   LAYOUT: links-only nav, bio + photo, Research cards, Teaching in two columns */
+:root{color-scheme:light;--bg:#fbf7f1;--ink:#2b2420;--muted:#6f645b;--accent:#a65a36;--soft:#f3e9dd;--rule:#e7dccf;--sun1:#f6c89f;--sun2:#d9744a;--hf:'Lora',Georgia,serif;--bf:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--bf);overflow-x:clip}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
+
+.top{position:sticky;top:0;z-index:5;background:var(--bg);max-width:880px;margin:0 auto;padding:clamp(18px,3vw,28px) max(5vw,18px) 4px;transition:padding .25s ease}
+.top.small{padding-top:10px}
+.top .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px}
+.top h1{font:600 clamp(28px,4vw,36px)/1.1 var(--hf);margin:0;transition:font-size .25s ease}
+.top.small h1{font-size:22px}
+.top.small .squiggle{margin-top:6px}
+.top h1 a{color:var(--ink);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 28px;list-style:none;margin:0;padding:0}
+.squiggle{height:20px;margin-top:12px;transition:margin .25s ease;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201000%2020%27%20preserveAspectRatio%3D%27none%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20x2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23f2b07f%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23d9744a%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20vector-effect%3D%27non-scaling-stroke%27%20d%3D%27M4%2012%20C%20120%206%2C%20230%205%2C%20360%209%20S%20600%2015%2C%20740%2010%20S%20930%205%2C%20996%208%27%20fill%3D%27none%27%20stroke%3D%27url%28%23g%29%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20vector-effect%3D%27non-scaling-stroke%27%20d%3D%27M60%2015%20C%20220%2011%2C%20420%2012%2C%20600%2014%20S%20850%2011%2C%20960%2012%27%20fill%3D%27none%27%20stroke%3D%27url%28%23g%29%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20opacity%3D%27.5%27/%3E%3C/svg%3E") no-repeat center/100% 100%}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0;display:inline-block;background:linear-gradient(90deg,var(--sun1),var(--sun2)) 0 85%/0 2px no-repeat;transition:background-size .25s}
+nav a:hover{background-size:100% 2px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(28px,5vw,60px);align-items:center;padding:clamp(20px,3vw,36px) 0 clamp(8px,2vw,16px)}
+.bio{margin:0 0 20px;max-width:58ch}
+.bio strong{font-weight:600}
+.contact{margin:0;color:var(--muted);font-size:15.5px}
+.contact a{color:var(--accent)}
+.photo{position:relative;justify-self:end;width:100%;max-width:300px;margin:0 14px 14px 0}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--accent);border-radius:20px;opacity:.55}
+.photo::before,.photo img{transition:transform .35s ease}
+.photo:hover img{transform:translate(-4px,-4px)}
+.photo:hover::before{transform:translate(4px,4px)}
+::selection{background:#f6c89f;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+.photo img{display:block;position:relative;width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+
+section{padding:clamp(20px,3vw,32px) 0}
+h2{font:600 clamp(26px,3.2vw,32px)/1.2 var(--hf);margin:0 0 14px}
+.sub{display:flex;align-items:center;gap:14px;font:italic 500 18px/1.3 var(--hf);color:var(--muted);margin:0 0 16px}
+.sub::after{content:"";flex:1;height:1px;background:var(--rule)}
+
+.papers{display:grid;gap:12px}
+.paper{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:18px 22px;transition:transform .2s,box-shadow .2s}
+.paper:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(80,50,30,.08)}
+.ptitle{font:600 18.5px/1.4 var(--hf);margin:0}
+.authors{color:var(--muted);margin:4px 0 0;font-size:15px}
+.pres{margin:10px 0 0;font-size:15px;color:var(--muted)}
+.pres b{font-weight:500;color:var(--ink)}
+.plinks{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:10px}
+.plinks > a{font-size:15px;font-weight:500;text-decoration:none;padding:4px 0}
+.plinks > a:hover{text-decoration:underline}
+.abs-btn{font:500 15px/1.4 var(--bf);color:var(--accent);background:none;border:0;padding:4px 0;cursor:pointer}
+.abs-btn::before{content:"+ "}
+.abs-btn[aria-expanded=true]::before{content:"− "}
+.abs-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.abstract{margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.tcard{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:18px 22px}
+.tcard h3{font:600 16px/1.35 var(--hf);margin:0}
+.tcard .lvl{color:var(--muted);font-size:14px;margin:2px 0 10px}
+.tcard ul{list-style:none;margin:0;padding:0}
+.tcard li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px dashed var(--rule);font-size:15.5px}
+.tcard .yr{color:var(--muted);white-space:nowrap}
+
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
+
+@media(max-width:700px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .photo{order:-1;justify-self:start;max-width:240px}
+  .top .bar{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <h1><a href="#top">Milica Vranić</a></h1>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="squiggle" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+  <div class="hero" id="top">
+    <div>
+      <p class="bio">I am a PhD candidate in Economics at Universidad Carlos III de Madrid, advised by <a href="https://npwarn.wixsite.com/warn-lekfuangfu">Warn N. Lekfuangfu</a> and <a href="https://economia.uc3m.es/acabrales/">Antonio Cabrales</a>. My research interests are in <strong>labor</strong>, <strong>education</strong>, and <strong>development economics</strong>, with a focus on human capital and inequality within and across generations.</p>
+      <p class="contact">Contact: <a href="mailto:mvranic@eco.uc3m.es">mvranic@eco.uc3m.es</a></p>
+    </div>
+    <div class="photo"><img src="photo.jpg" alt="Portrait of Milica Vranić"></div>
+  </div>
+
+  <section id="research">
+    <h2>Research</h2>
+    <p class="sub">Work in progress</p>
+    <div class="papers">
+      <article class="paper">
+        <p class="ptitle">Aspirational Mobility among Teenagers: Global Patterns and the Great Gatsby Curve</p>
+        <p class="authors">with <a href="https://npwarn.wixsite.com/warn-lekfuangfu">Warn N. Lekfuangfu</a> and <a href="https://sites.google.com/view/kourtellos">Andros Kourtellos</a></p>
+        <p class="pres"><b>Presented at:</b> Workshop on Intergenerational Mobility, University of Cyprus (November 2026)</p>
+        <div class="plinks">
+          <button class="abs-btn" aria-expanded="false" aria-controls="abs1">Abstract</button>
+          <a href="slides_aspirations_nov2026.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
+        </div>
+        <p class="abstract" id="abs1" hidden>We study intergenerational mobility in adolescents’ occupational aspirations across countries. Using six PISA waves from 2000 to 2025, covering 98 countries and about 1.8 million 15-year-olds, we compare the occupation students expect to hold at age 30 with their father’s occupation, ranked within country and wave, and estimate rank-rank slopes as in the income-mobility literature. We document how aspirational mobility differs by gender and migration status and across countries, how it relates to income inequality (an “Aspirational Great Gatsby Curve”), and how aspirations at 15 compare with the occupations that the same birth cohorts hold as adults.</p>
+      </article>
+      <article class="paper">
+        <p class="ptitle">Ash in the Air: Human Capital Consequences of Volcanic Pollution in Indonesia</p>
+        <p class="authors">with <a href="https://npwarn.wixsite.com/warn-lekfuangfu">Warn N. Lekfuangfu</a> and María Valkov</p>
+        <div class="plinks">
+          <button class="abs-btn" aria-expanded="false" aria-controls="abs2">Abstract</button>
+        </div>
+        <p class="abstract" id="abs2" hidden>We study how air pollution from volcanic eruptions affects children’s health and development in Indonesia. Combining the Indonesian Family Life Survey with hourly wind data and eruption records, we compare children living downwind and upwind of active volcanoes, and examine both direct health effects and effects through household income.</p>
+      </article>
+      <article class="paper">
+        <p class="ptitle">Habsburg Legacies and Yugoslavia's 1975 Vocation-Oriented School Reform</p>
+        <div class="plinks">
+          <button class="abs-btn" aria-expanded="false" aria-controls="abs3">Abstract</button>
+        </div>
+        <p class="abstract" id="abs3" hidden>In 1975, socialist Yugoslavia replaced its separate gymnasia, technical and vocational schools with a single system of “directed education”, partly to break the pattern in which girls and boys followed different educational paths. Comparing neighbouring places on either side of the old Habsburg–Ottoman border in Serbia, I study whether the reform changed gendered educational choices, and whether its effects depended on a region’s educational history.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <div class="tgrid">
+      <div class="tcard">
+        <h3>Universidad Carlos III de Madrid</h3>
+        <p class="lvl">Teaching assistant, undergraduate</p>
+        <ul>
+          <li><span>Public Economics</span><span class="yr">2026</span></li>
+          <li><span>Econometrics</span><span class="yr">2023–2026</span></li>
+          <li><span>Principles of Economics</span><span class="yr">2023–2024</span></li>
+        </ul>
+      </div>
+      <div class="tcard">
+        <h3>University of Milan</h3>
+        <p class="lvl">Teaching assistant, graduate</p>
+        <ul>
+          <li><span>Development Economics</span><span class="yr">2020–2022</span></li>
+          <li><span>Advanced Computer Skills</span><span class="yr">2020–2021</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Last updated: December 2026</div>
+</footer>
+<script>
+{
+  const top = document.querySelector('.top');
+  const onScroll = () => top.classList.toggle('small', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  const els = document.querySelectorAll('.paper, .tcard');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+    els.forEach((el, i) => {
+      if (el.getBoundingClientRect().top < innerHeight) return;
+      el.classList.add('reveal'); el.style.transitionDelay = (i % 3) * 80 + 'ms'; io.observe(el);
+    });
+    setTimeout(() => els.forEach(el => el.classList.add('in')), 2500);
+  }
+  document.querySelectorAll('.abs-btn').forEach(b => b.addEventListener('click', () => {
+    const p = document.getElementById(b.getAttribute('aria-controls'));
+    const open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', String(!open));
+    p.hidden = open;
+  }));
+}
+</script>
+</body>
+</html>
